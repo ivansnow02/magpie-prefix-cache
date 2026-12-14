@@ -1,0 +1,11 @@
+{
+  "name": "magpie-prefix-cache",
+  "version": "0.1.0",
+  "description": "Reuse prompt cache routing keys across Responses API sessions with shared conversation history.",
+  "type": "module",
+  "files": ["prefix-cache.hooks.mjs", "README.md", "LICENSE"],
+  "keywords": ["magpie", "magpie-hooks", "magpie-gateway", "prompt-cache", "codex", "pi"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/ivansnow02/magpie-prefix-cache.git" },
+  "magpie": { "hooks": "./prefix-cache.hooks.mjs" }
+}
